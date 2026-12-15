@@ -38,10 +38,10 @@ Computer vision         █████████████░░░░░�
 
 ## 🚀 Projects worth exploring
 
-### 🇫🇷 France Apply Website
+### 🇫🇷 [France Apply Website](https://vivrefrance.com)
 A full-stack platform for discovering and managing application opportunities in France.
 
-### 🪙 ZarBroker Gold Website
+### 🪙 [ZarBroker Gold Website](https://zar-broker.com/)
 A gold and brokerage website designed around market tracking and a clear user experience.
 
 ### 🖼️ [Image Processing](https://github.com/schahinheidari/image-processing)
