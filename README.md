@@ -14,7 +14,7 @@
 
 ---
 
-I turn research ideas and scientific models into software that is easier to validate, operate, and understand across Python and Java services, simulation workflows, interactive interfaces, and practical AI-assisted engineering.
+I turn research ideas and scientific models into software that is easier to validate, operate, and understand. My work sits at the intersection of Python and Java services, interactive interfaces, simulation workflows, and practical AI-assisted engineering.
 
 ## Expertise
 
@@ -25,6 +25,10 @@ I turn research ideas and scientific models into software that is easier to vali
 | Simulation & optimization | Applied & agentic AI |
 | --- | --- |
 | Integrating computational models, improving calculation performance, and enabling scenario exploration. | Integrating LLMs and agentic workflows with human supervision and engineering quality. |
+
+<p align="center">
+  <img src="./assets/cards/expertise.svg" width="780" alt="Overview of Shahin's four areas of expertise: scientific software engineering, full-stack architecture, simulation and optimization, and applied agentic AI" />
+</p>
 
 ## Core stack
 
@@ -44,6 +48,10 @@ I turn research ideas and scientific models into software that is easier to vali
 
 ## Selected work
 
+<p align="center">
+  <a href="https://github.com/schahinheidari/schahinheidari"><img src="./assets/cards/neatwork.svg" width="780" alt="NeatWork scientific software engineering project card" /></a>
+</p>
+
 ### NeatWork — scientific software engineering
 
 NeatWork is the flagship engineering project because it connects scientific computation, service architecture, interactive interfaces, and validation.
@@ -61,9 +69,17 @@ Multilingual platform work across Java/Spring Boot, Python/FastAPI, React, OpenA
 
 **3.1 MB → 307 KB** · approximately 90% less initial data volume, as reported by the project benchmark.
 
+<p align="center">
+  <a href="https://vivrefrance.com"><img src="./assets/cards/apply-france.svg" width="780" alt="Apply France full-stack and applied AI project card" /></a>
+</p>
+
 ### Research in Mixed Reality — LGP
 
 Research-oriented work combining Unity, C#, Python, process mining, data analysis, mixed reality, augmented reality, and industrial workflow visualization.
+
+<p align="center">
+  <img src="./assets/cards/mixed-reality.svg" width="780" alt="Research in Mixed Reality project card for Unity, C Sharp, Python, process mining, and industrial workflow visualization" />
+</p>
 
 ### Open-source engineering projects
 
